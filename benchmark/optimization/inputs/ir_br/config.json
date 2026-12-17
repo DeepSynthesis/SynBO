@@ -122,7 +122,7 @@
     312
   ],
   "descriptors": "Mordred 2D (ignore_3D=True), separate CN and NN blocks",
-  "preprocessing": "Per family: drop columns with any nonfinite entry, constants, then later columns correlated >0.95 in absolute Pearson correlation with any earlier column; minmax scaling.",
+  "preprocessing": "Within each of the CN and NN families, remove nonfinite and constant columns, then remove later columns with absolute Pearson correlation above 0.95 to any earlier column. The frozen synbo_features.npz stores min-max scaled features.",
   "cost": "Count initial points and full completed hit batch; failures count as 100. Also retain first-hit position.",
   "initial_sampling": "numpy.default_rng(seed).choice(n_candidates, 2, replace=False); paired across methods",
   "total_campaigns": 700,
@@ -180,5 +180,7 @@
   "new_methods": [
     "OFAT",
     "Random"
-  ]
+  ],
+  "synbo_scaling": "zscore",
+  "synbo_descriptor_notes": "SynBO and SynBO-std apply per-column Z-scores to the frozen features across distinct CN and NN levels separately before fitting."
 }

@@ -29,7 +29,7 @@
         10,
         64
       ],
-      "synbo_scaling": "frozen verified per-task minmax DFT",
+      "synbo_scaling": "zscore",
       "previous_top1_threshold": 83.05926827100001,
       "previous_top1_candidates": 8,
       "target_candidates": 4
@@ -63,7 +63,7 @@
         10,
         64
       ],
-      "synbo_scaling": "frozen verified per-task minmax DFT",
+      "synbo_scaling": "zscore",
       "previous_top1_threshold": 63.707093021900064,
       "previous_top1_candidates": 8,
       "target_candidates": 4
@@ -97,7 +97,7 @@
         10,
         64
       ],
-      "synbo_scaling": "frozen verified per-task minmax DFT",
+      "synbo_scaling": "zscore",
       "previous_top1_threshold": 52.5974555464,
       "previous_top1_candidates": 8,
       "target_candidates": 4
@@ -131,7 +131,7 @@
         10,
         64
       ],
-      "synbo_scaling": "frozen verified per-task minmax DFT",
+      "synbo_scaling": "zscore",
       "previous_top1_threshold": 97.31773361460002,
       "previous_top1_candidates": 8,
       "target_candidates": 4
@@ -165,7 +165,7 @@
         10,
         64
       ],
-      "synbo_scaling": "frozen verified per-task minmax DFT",
+      "synbo_scaling": "zscore",
       "previous_top1_threshold": 93.80834193500002,
       "previous_top1_candidates": 8,
       "target_candidates": 4
@@ -181,32 +181,33 @@
         "base"
       ],
       "descriptors": {
-        "solvent": "RDKit",
-        "ligand": "RDKit",
-        "reactant1": "RDKit",
-        "reactant2": "RDKit",
-        "base": "RDKit"
+        "solvent": "dft",
+        "ligand": "dft",
+        "reactant1": "dft",
+        "reactant2": "dft",
+        "base": "dft"
       },
       "gryffin_descriptors": {
-        "solvent": "RDKit",
-        "ligand": "RDKit",
-        "reactant1": "RDKit",
-        "reactant2": "RDKit",
-        "base": "RDKit"
+        "solvent": "dft",
+        "ligand": "dft",
+        "reactant1": "dft",
+        "reactant2": "dft",
+        "base": "dft"
       },
       "threshold": 96.79650000000001,
       "candidates": 4608,
       "synbo_dims": [
-        217,
-        217,
-        217,
-        217,
-        209
+        22,
+        72,
+        20,
+        8,
+        59
       ],
-      "synbo_scaling": "minmax",
+      "synbo_scaling": "zscore",
       "previous_top1_threshold": 96.0,
       "previous_top1_candidates": 53,
-      "target_candidates": 24
+      "target_candidates": 24,
+      "synbo_descriptor_notes": "The optimization benchmark standardizes all 179 Shields-Doyle DFT features and both blank indicators (ligand_absent and base_absent) across the levels of each factor. The separate attribution study keeps binary 0/1 columns unscaled."
     },
     "CHA": {
       "dataset": "CHA_HTE",
@@ -377,7 +378,8 @@
     "acquisition": "native qLogEI sequential batch, 128 Sobol samples",
     "accuracy": "medium",
     "observed_targets": "Yeo-Johnson power transform plus standardization fitted only to completed observations (linear Z-score fallback for n < 6)",
-    "std_difference": "Matched flat ARD Matern 5/2 GP with pairwise RMS lengthscale prior d_rms; all other settings identical"
+    "std_difference": "Matched flat ARD Matern 5/2 GP with pairwise RMS lengthscale prior d_rms; all other settings identical",
+    "descriptor_scaling": "SynBO and SynBO-std use per-column Z-scores over the distinct feasible levels of each factor within each task. CHA uses pre-standardized blocks from synbo_features.npz."
   },
   "native_policies": {
     "EDBO+": "Unmodified vendored 1000 Adam steps; EHVI; Sobol sampler; CPU; incomplete proposals are errors, never random completion",

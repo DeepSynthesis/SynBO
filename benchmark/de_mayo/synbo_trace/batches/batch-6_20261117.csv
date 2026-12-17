@@ -1,0 +1,6 @@
+batch,index,type,CPA,Lewis_acid,Solvent,reactant2_eq,pred yield,pred ee,yield,ee
+6,1,exploit,cpa_02,lewis_acid_13,n-hexane,2.0,30.64±15.56,74.22±18.18,0,0
+6,2,exploit,cpa_02,lewis_acid_13,PhCF3,2.0,30.56±15.06,75.62±16.86,46,93
+6,3,exploit,cpa_07,lewis_acid_21,PhCF3,2.0,40.90±14.40,59.75±19.46,58,88
+6,4,exploit,cpa_02,lewis_acid_18,PhCF3,2.0,48.17±14.74,47.36±16.57,32,65
+6,5,exploit,cpa_02,lewis_acid_13,DCE,2.0,35.28±15.28,72.40±17.60,61,93

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "SynBO: Bayesian Optimization in Combinatorial Chemical Spaces"
+message: "If you use SynBO in your research, please cite this software using the metadata below."
+type: software
+version: "1.0.1"
+license: MIT
+repository-code: "https://github.com/Deepsynthesis/SynBO"
+url: "https://synbo.deepsynthesis.top"
+keywords:
+  - bayesian optimization
+  - combinatorial chemistry
+  - gaussian process
+  - reaction optimization
+  - chemical informatics
+authors:
+  - family-names: Tan
+    given-names: Zhenzhi
+    affiliation: "Department of Chemistry, Tsinghua University"
+    email: "tanzhenzhi8@gmail.com"
+  - family-names: Yang
+    given-names: Qi
+    affiliation: "Haihe Laboratory of Sustainable Chemical Transformations"
+    email: "yangqi@hlsct.cn"
+  - family-names: Luo
+    given-names: Sanzhong
+    affiliation: "Department of Chemistry, Tsinghua University"
+    email: "luosz@tsinghua.edu.cn"

@@ -1,0 +1,4 @@
+name,nucleophile_number_of_atoms,nucleophile_charge,nucleophile_molar_mass,nucleophile_hardness,nucleophile_E_scf,nucleophile_ES3_transition,nucleophile_ES9_transition,nucleophile_vib_10_dip_strength
+2a,0.05882352941176494,1.0,0.0,0.48701880035809353,1.0000000000000004,0.0,0.0,1.0
+2b,1.0,1.0,1.0,0.0,0.0,0.36666666666666714,0.6514705882352949,0.034184838383758034
+2c,0.0,0.0,0.2797565280905716,1.0000000000000018,0.3693309934283251,1.0,1.0,0.0

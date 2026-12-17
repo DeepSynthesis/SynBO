@@ -1,0 +1,8 @@
+source,source_rows,benchmark_structures,matched_structures
+cap_building_blocks,42,14,1
+bridge_building_blocks,68,13,8
+core_building_blocks,161,19,4
+experimental_observations,413,3458,0
+full_exp_dataset,1129,3458,0
+tddft_dataset_filtered_selected,92880,3458,20
+full_dataset_comp,182888,3458,32

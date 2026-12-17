@@ -1,0 +1,59 @@
+{
+  "doi": "https://doi.org/10.1073/pnas.2400439121",
+  "source": "https://doi.org/10.22002/h5rah-5z170",
+  "dataset_file": "TrpB.csv",
+  "sha256": "c38f29b588c06f205f700b2602f003d877dac61d6c38012a07edf4d526da7fc8",
+  "rows": 160000,
+  "levels": {
+    "site183": 20,
+    "site184": 20,
+    "site227": 20,
+    "site228": 20
+  },
+  "cartesian_space_size": 160000,
+  "reaction_space": {
+    "reagent_types": [
+      "site183",
+      "site184",
+      "site227",
+      "site228"
+    ],
+    "name_suffix": "_atchley",
+    "index_col": "name",
+    "feasible_from_dataset": false
+  },
+  "objective": {
+    "name": "fitness",
+    "direction": "max",
+    "unit": "dimensionless"
+  },
+  "initialization": {
+    "method": "numpy.default_rng(base_seed + round_index).choice(rows, 5, replace=False)",
+    "base_seed": 199,
+    "round_index_base": 0,
+    "num_rounds": 200,
+    "points_per_round": 5,
+    "target_blind": true
+  },
+  "label_source_column": "fitness_source",
+  "label_counts": {
+    "measured": 159129,
+    "author_knn_imputed": 871
+  },
+  "fitness": "Growth-selection fitness, preserved as supplied for each variant.",
+  "active": "Boolean annotation copied from the corresponding source table.",
+  "row_order": "Lexicographic amino acid order over sites 183, 184, 227, 228; zero-based index.",
+  "candidate_pool": "Full product of the 20 canonical amino acids at the four sites. Stop-containing variants are outside this design.",
+  "source_files": [
+    {
+      "path": "source/four-site_simplified_AA_data.csv",
+      "url": "https://data.caltech.edu/api/records/h5rah-5z170/files/data.zip/container/data/figure_data/4-site_merged_replicates/20230827/four-site_simplified_AA_data.csv",
+      "sha256": "d7e3ab4bcb721819ddf79ac0c9d322046dcdc4ce7d0df7d5ccd423fee771cb76"
+    },
+    {
+      "path": "source/20230828_KNN_imputed_TrpB.csv",
+      "url": "https://data.caltech.edu/api/records/h5rah-5z170/files/data.zip/container/data/figure_data/4-site_imputed/20230828_KNN_imputed_TrpB.csv",
+      "sha256": "83b4db9f82fe8d09c4bf7006f3cc730d511eee12147e8fe2e9198281960f34c4"
+    }
+  ]
+}

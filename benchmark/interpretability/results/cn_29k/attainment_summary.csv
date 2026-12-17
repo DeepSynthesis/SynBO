@@ -1,0 +1,4 @@
+strategy,mean_experiments,median_experiments,hits,n_seeds,mean_best_y
+OFAT,77.2,100.0,17,50,27.605561253999998
+Random,77.88,100.0,21,50,29.973218029999998
+SynBO,58.52,61.0,32,50,33.343497674

@@ -1,0 +1,6 @@
+batch,index,type,CPA,Lewis_acid,Solvent,reactant2_eq,pred yield,pred ee,yield,ee
+7,1,exploit,cpa_02,lewis_acid_13,Cl5-Cyclopropane,2.0,66.19±8.44,102.56±13.69,14,52
+7,2,exploit,cpa_07,lewis_acid_13,Cl5-Cyclopropane,2.0,75.38±14.66,61.19±20.86,15,32
+7,3,exploit,cpa_03,lewis_acid_13,Cl5-Cyclopropane,2.0,60.21±17.52,83.14±25.63,0,0
+7,4,exploit,cpa_07,lewis_acid_21,Cl5-Cyclopropane,2.0,69.45±16.83,70.64±25.08,24,70
+7,5,exploit,cpa_02,lewis_acid_13,DMF,2.0,53.31±15.03,86.40±20.97,0,0

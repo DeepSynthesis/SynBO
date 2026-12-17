@@ -1,0 +1,402 @@
+{
+  "tasks": {
+    "BH1": {
+      "dataset": "B-H_HTE",
+      "target": "yield",
+      "factors": [
+        "aryl_halide",
+        "additive",
+        "base",
+        "ligand"
+      ],
+      "descriptors": {
+        "aryl_halide": "dft",
+        "additive": "dft",
+        "base": "dft",
+        "ligand": "dft"
+      },
+      "gryffin_descriptors": {
+        "aryl_halide": "dft",
+        "additive": "dft",
+        "base": "dft",
+        "ligand": "dft"
+      },
+      "threshold": 83.33858369039997,
+      "candidates": 790,
+      "synbo_dims": [
+        27,
+        19,
+        10,
+        64
+      ],
+      "synbo_scaling": "frozen verified per-task minmax DFT",
+      "previous_top1_threshold": 83.05926827100001,
+      "previous_top1_candidates": 8,
+      "target_candidates": 4
+    },
+    "BH2": {
+      "dataset": "B-H_HTE",
+      "target": "yield",
+      "factors": [
+        "aryl_halide",
+        "additive",
+        "base",
+        "ligand"
+      ],
+      "descriptors": {
+        "aryl_halide": "dft",
+        "additive": "dft",
+        "base": "dft",
+        "ligand": "dft"
+      },
+      "gryffin_descriptors": {
+        "aryl_halide": "dft",
+        "additive": "dft",
+        "base": "dft",
+        "ligand": "dft"
+      },
+      "threshold": 66.02708319304999,
+      "candidates": 792,
+      "synbo_dims": [
+        27,
+        19,
+        10,
+        64
+      ],
+      "synbo_scaling": "frozen verified per-task minmax DFT",
+      "previous_top1_threshold": 63.707093021900064,
+      "previous_top1_candidates": 8,
+      "target_candidates": 4
+    },
+    "BH3": {
+      "dataset": "B-H_HTE",
+      "target": "yield",
+      "factors": [
+        "aryl_halide",
+        "additive",
+        "base",
+        "ligand"
+      ],
+      "descriptors": {
+        "aryl_halide": "dft",
+        "additive": "dft",
+        "base": "dft",
+        "ligand": "dft"
+      },
+      "gryffin_descriptors": {
+        "aryl_halide": "dft",
+        "additive": "dft",
+        "base": "dft",
+        "ligand": "dft"
+      },
+      "threshold": 53.87487728089998,
+      "candidates": 790,
+      "synbo_dims": [
+        27,
+        19,
+        10,
+        64
+      ],
+      "synbo_scaling": "frozen verified per-task minmax DFT",
+      "previous_top1_threshold": 52.5974555464,
+      "previous_top1_candidates": 8,
+      "target_candidates": 4
+    },
+    "BH4": {
+      "dataset": "B-H_HTE",
+      "target": "yield",
+      "factors": [
+        "aryl_halide",
+        "additive",
+        "base",
+        "ligand"
+      ],
+      "descriptors": {
+        "aryl_halide": "dft",
+        "additive": "dft",
+        "base": "dft",
+        "ligand": "dft"
+      },
+      "gryffin_descriptors": {
+        "aryl_halide": "dft",
+        "additive": "dft",
+        "base": "dft",
+        "ligand": "dft"
+      },
+      "threshold": 98.85754246855,
+      "candidates": 792,
+      "synbo_dims": [
+        27,
+        19,
+        10,
+        64
+      ],
+      "synbo_scaling": "frozen verified per-task minmax DFT",
+      "previous_top1_threshold": 97.31773361460002,
+      "previous_top1_candidates": 8,
+      "target_candidates": 4
+    },
+    "BH5": {
+      "dataset": "B-H_HTE",
+      "target": "yield",
+      "factors": [
+        "aryl_halide",
+        "additive",
+        "base",
+        "ligand"
+      ],
+      "descriptors": {
+        "aryl_halide": "dft",
+        "additive": "dft",
+        "base": "dft",
+        "ligand": "dft"
+      },
+      "gryffin_descriptors": {
+        "aryl_halide": "dft",
+        "additive": "dft",
+        "base": "dft",
+        "ligand": "dft"
+      },
+      "threshold": 94.70049883899999,
+      "candidates": 791,
+      "synbo_dims": [
+        27,
+        19,
+        10,
+        64
+      ],
+      "synbo_scaling": "frozen verified per-task minmax DFT",
+      "previous_top1_threshold": 93.80834193500002,
+      "previous_top1_candidates": 8,
+      "target_candidates": 4
+    },
+    "Suzuki": {
+      "dataset": "suzuki_HTE",
+      "target": "mp_yield",
+      "factors": [
+        "solvent",
+        "ligand",
+        "reactant1",
+        "reactant2",
+        "base"
+      ],
+      "descriptors": {
+        "solvent": "RDKit",
+        "ligand": "RDKit",
+        "reactant1": "RDKit",
+        "reactant2": "RDKit",
+        "base": "RDKit"
+      },
+      "gryffin_descriptors": {
+        "solvent": "RDKit",
+        "ligand": "RDKit",
+        "reactant1": "RDKit",
+        "reactant2": "RDKit",
+        "base": "RDKit"
+      },
+      "threshold": 96.79650000000001,
+      "candidates": 4608,
+      "synbo_dims": [
+        217,
+        217,
+        217,
+        217,
+        209
+      ],
+      "synbo_scaling": "minmax",
+      "previous_top1_threshold": 96.0,
+      "previous_top1_candidates": 53,
+      "target_candidates": 24
+    },
+    "CHA": {
+      "dataset": "CHA_HTE",
+      "target": "yield",
+      "factors": [
+        "concentration",
+        "temperature",
+        "base",
+        "ligand",
+        "solvent"
+      ],
+      "descriptors": {
+        "concentration": "desc",
+        "temperature": "desc",
+        "base": "dft",
+        "ligand": "dft",
+        "solvent": "dft"
+      },
+      "gryffin_descriptors": {
+        "base": "dft",
+        "ligand": "dft",
+        "solvent": "dft"
+      },
+      "threshold": 95.80850000000001,
+      "candidates": 1728,
+      "synbo_dims": [
+        1,
+        1,
+        308,
+        1815,
+        128
+      ],
+      "synbo_scaling": "zscore",
+      "previous_top1_threshold": 90.27120000000001,
+      "previous_top1_candidates": 18,
+      "target_candidates": 9
+    }
+  },
+  "methods": [
+    "SynBO",
+    "SynBO (std)",
+    "EDBO+",
+    "Dragonfly",
+    "Gryffin",
+    "Greedy",
+    "Random",
+    "OFAT"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "budget": 100,
+  "protocols": {
+    "A": {
+      "initial": 2,
+      "batch": 2,
+      "max_recommendations": 49
+    },
+    "B": {
+      "initial": 5,
+      "batch": 5,
+      "max_recommendations": 19
+    }
+  },
+  "quantile": "numpy.quantile(float64, 0.995, method=linear); comparisons in float64 without rounding",
+  "initialization": "default_rng(seed).permutation(full task candidate count); A first 2, B first 5; no yield filtering",
+  "synbo": {
+    "kernel": "HCKernel: block ARD Matern 5/2, learned decreasing order weights alpha, order 2, uniform subsets",
+    "acquisition": "native qLogEI sequential batch, 128 Sobol samples",
+    "accuracy": "medium",
+    "observed_targets": "Yeo-Johnson power transform plus standardization fitted only to completed observations (linear Z-score fallback for n < 6)",
+    "std_difference": "Matched flat ARD Matern 5/2 GP with pairwise RMS lengthscale prior d_rms; all other settings identical"
+  },
+  "native_policies": {
+    "EDBO+": "Unmodified vendored 1000 Adam steps; EHVI; Sobol sampler; CPU; incomplete proposals are errors, never random completion",
+    "Dragonfly": "Existing FiniteCandidateGPBandit: ei-ucb-ttei, hallucination, fit interval 5, native hyperparameter sampling",
+    "Gryffin": "Existing Gryffin, PCA 50, genetic acquisition; existing FiniteTableMapper for unused actual conditions; 1 internal CPU",
+    "Greedy": "Existing select_predicted_best: native SynBO GP posterior mean",
+    "Random": "Uniform remaining candidates without replacement",
+    "OFAT": "Batched adapter of existing factor traversal/rank escape; paired initial state uses best observed start; factor decisions deferred until batch feedback; skip nonexistent finite conditions"
+  },
+  "stop": "Only after full batch feedback; success cost equals full batch end; budget exhaustion remains unsuccessful",
+  "timeouts": "No algorithm-specific computational cutoff",
+  "gryffin_category_domain": "Before native PCA/config construction, filter descriptor category rows to exactly the task candidate factor levels; preserve descriptor row order. BH1-BH5 each allow exactly their own three aryl_halide categories.",
+  "numerical_repairs": {
+    "Gryffin": "Scoped subtraction of categorical/discrete logit maximum before normalized exponentiation; mathematically equivalent stable softmax; original native environment files unchanged.",
+    "Dragonfly": "Project only minmax endpoint roundoff within eight float64 ulps to exact [0,1] bounds; all other coordinates unchanged.",
+    "Greedy": "Only after native fitting fails: restore identical parameters and RNG, retry the same native fit with mathematically equivalent direct Euclidean distances to avoid squared-norm cancellation."
+  },
+  "ofat_batch_adapter": "Defer all factor ranking until full batch feedback. If pending or observed sweeps cannot fill a batch, deduplicate completed sweeps and advance deterministic mixed-radix rank escape, ranking only completed observations and anchoring at a real condition. Traversals remain one factor at a time; invalid finite conditions are skipped; no random substitution.",
+  "target": "Top0.5%",
+  "target_quantile": 0.995,
+  "BH_reporting": "Equal mean across fixed BH1..BH5 within each seed, then across seeds 1..50; task spaces and thresholds unchanged"
+}

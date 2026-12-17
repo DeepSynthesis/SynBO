@@ -1,0 +1,72 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.12", "3.13"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[test]"
+
+      - name: Run unit tests
+        run: pytest --no-cov -q
+
+      - name: Verify CLI and Python API smoke workflow
+        run: |
+          synbo --version
+          python - <<'EOF'
+          import subprocess, tempfile
+          from pathlib import Path
+          import pandas as pd
+          from synbo import ReactionOptimizer
+          from synbo.descriptor import calc_spoc_desc
+
+          with tempfile.TemporaryDirectory() as tmp:
+              tmp_dir = Path(tmp)
+              calc_spoc_desc(
+                  smiles_list=["CCO", "CC(=O)O", "c1ccccc1"],
+                  name_list=["EtOH", "AcOH", "Benzene"],
+                  save_path=tmp_dir / "solvent.csv",
+                  fp_type="RDKit",
+                  desc_type_to_filename=False,
+              )
+              opt = ReactionOptimizer(
+                  opt_metrics=["yield"],
+                  opt_type="auto",
+                  random_seed=42,
+                  progress_level=0,
+                  save_dir=tmp_dir / "out",
+              )
+              opt.load_rxn_space({"a": ["a1", "a2", "a3"], "b": ["b1", "b2", "b3"]})
+              opt.load_desc()
+              opt.initialize(batch_size=3, sampling_method="lhs")
+              b0 = opt.save_results(filetype="csv")
+              df = pd.read_csv(b0)
+              df["yield"] = [40.0, 75.0, 55.0]
+              opt.load_prev_rxn(df)
+              opt.optimize(batch_size=2, sg_model="HCGP", accuracy="tiny", device="cpu")
+              opt.save_results(filetype="csv")
+
+              cfg = tmp_dir / "synbo_config.json"
+              subprocess.run(["synbo", "create-config", "-o", str(cfg)], check=True)
+              subprocess.run(["synbo", "validate", str(cfg)], check=True)
+          EOF

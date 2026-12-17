@@ -1,0 +1,6 @@
+batch,index,type,CPA,Lewis_acid,Solvent,reactant2_eq,pred yield,pred ee,yield,ee
+10,1,exploit,cpa_07,lewis_acid_21,DCM,2.0,75.42±5.04,97.19±5.45,90,93
+10,2,exploit,cpa_07,lewis_acid_17,DCM,2.0,51.73±23.37,69.26±30.30,73,91
+10,3,exploit,cpa_07,lewis_acid_20,DCM,1.0,75.92±8.11,86.86±7.45,67,93
+10,4,exploit,cpa_02,lewis_acid_13,C6HF5,2.0,39.57±22.78,75.29±31.13,36,63
+10,5,exploit,cpa_02,lewis_acid_13,C6F5Br,2.0,28.73±27.69,66.75±38.94,21,49

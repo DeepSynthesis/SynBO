@@ -1,0 +1,35 @@
+{
+  "B-H": {
+    "datasets/B-H_HTE/descriptors/additive_dft.csv": "8a65273e804e1ed779b67161e9c6d080771bf3be7fbe6a2866a4bcdc5378d67c",
+    "datasets/B-H_HTE/descriptors/aryl_halide_dft.csv": "bed1da826bbd2d3929ef4f7b1bd7cd03d3d86aaf2a8e67ab75af94d12377b6dc",
+    "datasets/B-H_HTE/descriptors/base_dft.csv": "f6761c56352ed4823e0e9a06785a3f6e15aa596c8df7650a747c402b4779c429",
+    "datasets/B-H_HTE/descriptors/ligand_dft.csv": "cf6eec64124918bb4b1dceeb08fc7bc943850a80ee935afdda62f8088a128361"
+  },
+  "Suzuki": {
+    "datasets/suzuki_HTE/descriptors/base_dft.csv": "06b4e5b81e2c27460856c738dc86e68eab0939d90839784041fd90ca94036810",
+    "datasets/suzuki_HTE/descriptors/ligand_dft.csv": "a85ad0d162c0c6ddd2a29459fdbf1812601e3063408febc5df5a45bd059fe428",
+    "datasets/suzuki_HTE/descriptors/reactant1_dft.csv": "8ed6fb6aadea36572f07a1495beff117cbd73563ce54438d6b133ec0644eeb6d",
+    "datasets/suzuki_HTE/descriptors/reactant2_dft.csv": "3dc2f9d5198cd8e10e2a2bd36d292f92a8a1c309f438a099c330e95b3d9c4392",
+    "datasets/suzuki_HTE/descriptors/solvent_dft.csv": "f8a3cc27564027bbcdf56b2e4a06419dc303021abfb44377b5b7eced34f6cdd2"
+  },
+  "CHA": {
+    "optimization/inputs/hte/CHA/synbo_features.npz": "dd419e086a5436f425b4bca1a3882f7f1cfbf5e01ff1b64415cb95849b454492",
+    "datasets/CHA_HTE/descriptors/base_dft.csv": "d813dcf9db7a563157e78e5bbf5b1e57d01869a1f8f5026431118a514cfa52ed",
+    "datasets/CHA_HTE/descriptors/concentration_desc.csv": "d0edc2174d188567d7d66b66334b4c83bb060b3848ba855a8b5a27f55222d6cb",
+    "datasets/CHA_HTE/descriptors/ligand_dft.csv": "31aed9732aed70d560a6a67e0d2a0639fe1962aead038c1d72df628dade3aace",
+    "datasets/CHA_HTE/descriptors/solvent_dft.csv": "f5cd80456e0b3ce05f2f717293abcd7cd3ced3e3684b3720bc58fa931b7be73c",
+    "datasets/CHA_HTE/descriptors/temperature_desc.csv": "747be7b7ceb24e174ca14820f6b5f69ce637e585dcfb93acb0fed6fb35e571aa"
+  },
+  "TrpB": {
+    "optimization/inputs/trpb/inputs.npz": "a134aac6d04247036baa8369b1fd510f2e068497c9dd7d83aef8cb4bea3984d5"
+  },
+  "Ir-Br": {
+    "optimization/inputs/ir_br/synbo_features.npz": "db7e7445a0dcf98e34421249e5e18289032bdd6354abd71f8f5810cc5e8b932e"
+  },
+  "dye_lasers": {
+    "optimization/inputs/dye_lasers/inputs.npz": "3adce15c76e1ac337a33d893bed2a95507a0663f148c4d35926a1254e2c8e8bc",
+    "datasets/dye_lasers/descriptors/frag_a_descriptors.csv": "a042406d3915e23fb7805e4eda41efaae186216ddb70842f4f6c1954afede890",
+    "datasets/dye_lasers/descriptors/frag_b_descriptors.csv": "b5efccee93472bfd258024c142a82deeb33dcdfe206d1bc9a6f6bf989391c97f",
+    "datasets/dye_lasers/descriptors/frag_c_descriptors.csv": "c6227b7e93edb8cf062ae99a51810d4bf3a762daf47f7153a02aa45287dbea49"
+  }
+}

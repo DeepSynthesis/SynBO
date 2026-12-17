@@ -1,0 +1,49 @@
+{
+  "data_paths": {
+    "dataset_file": "benchmark/datasets/C-N_coupling_HTE/C-N_coupling_HTE-origin.csv",
+    "descriptor_dir": "benchmark/datasets/C-N_coupling_HTE/descriptors_full"
+  },
+  "reaction_space": {
+    "reagent_types": [
+      "electro",
+      "ligand",
+      "catalyst",
+      "base",
+      "solvent",
+      "temperature"
+    ],
+    "name_suffix": [
+      "",
+      "_DFT",
+      "_DFT",
+      "_DFT",
+      "",
+      ""
+    ],
+    "index_col": [
+      "name",
+      "name",
+      "name",
+      "name",
+      "name",
+      "name"
+    ],
+    "feasible_from_dataset": true
+  },
+  "optimization_settings": {
+    "opt_metrics": [
+      "yield_3"
+    ],
+    "opt_direct_info": [
+      {
+        "opt_direct": "max",
+        "opt_range": [
+          0,
+          1
+        ],
+        "metric_weight": 1.0
+      }
+    ]
+  },
+  "note": "Loader configuration fragment; use the observed 29,572 rows as the feasible candidate set."
+}

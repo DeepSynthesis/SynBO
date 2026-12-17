@@ -1,0 +1,78 @@
+target,target_desc,method_key,method,n,mean_experiments,median_experiments,hits,extra_vs_synbo,p_raw,stars,mean_hv_at_100_pct
+y85_c006,"yield >= 85 & cost <= 0.06 (top 0.52%, 9 pts)",synbo,SynBO,100,19.72,16.0,100,0.0,,,99.98
+y85_c006,"yield >= 85 & cost <= 0.06 (top 0.52%, 9 pts)",std,SynBO-std,100,37.14,39.0,100,17.42,9.34678219145464e-20,***,99.93
+y85_c006,"yield >= 85 & cost <= 0.06 (top 0.52%, 9 pts)",edbo,EDBO+,100,53.34,54.0,95,33.62,1.028987111689258e-18,***,99.0
+y85_c006,"yield >= 85 & cost <= 0.06 (top 0.52%, 9 pts)",bodi,BODi,100,32.8,27.0,99,13.08,3.1102888097546606e-09,***,96.6
+y85_c006,"yield >= 85 & cost <= 0.06 (top 0.52%, 9 pts)",dragonfly,Dragonfly,100,33.56,32.0,100,13.84,1.210917655314105e-09,***,98.82
+y85_c006,"yield >= 85 & cost <= 0.06 (top 0.52%, 9 pts)",gryffin,Gryffin,100,100.0,100.0,0,80.28,1.5777218104420236e-30,***,75.18
+y85_c006,"yield >= 85 & cost <= 0.06 (top 0.52%, 9 pts)",greedy,Greedy,100,34.32,32.0,99,14.6,5.753911095756967e-10,***,95.91
+y85_c006,"yield >= 85 & cost <= 0.06 (top 0.52%, 9 pts)",ofat,OFAT,100,40.0,37.0,97,20.28,2.748024079288741e-18,***,99.08
+y85_c006,"yield >= 85 & cost <= 0.06 (top 0.52%, 9 pts)",random,Random,100,76.06,100.0,41,56.34,2.1232980124928754e-25,***,90.17
+y85_c006,"yield >= 85 & cost <= 0.06 (top 0.52%, 9 pts)",synbo_oh,SynBO (one-hot),100,19.44,17.0,100,-0.28,0.5486084151250735,ns,99.98
+y85_c006,"yield >= 85 & cost <= 0.06 (top 0.52%, 9 pts)",std_oh,SynBO-std (one-hot),100,19.48,16.0,100,-0.24,0.5846015608976723,ns,99.89
+y90_c010,"yield >= 90 & cost <= 0.10 (top 0.46%, 8 pts)",synbo,SynBO,100,21.94,20.0,100,0.0,,,99.98
+y90_c010,"yield >= 90 & cost <= 0.10 (top 0.46%, 8 pts)",std,SynBO-std,100,34.96,34.0,100,13.02,5.870084678405185e-11,***,99.93
+y90_c010,"yield >= 90 & cost <= 0.10 (top 0.46%, 8 pts)",edbo,EDBO+,100,53.52,54.0,95,31.58,1.4925667197297366e-15,***,99.0
+y90_c010,"yield >= 90 & cost <= 0.10 (top 0.46%, 8 pts)",bodi,BODi,100,46.44,34.0,85,24.5,9.659323099047552e-12,***,96.6
+y90_c010,"yield >= 90 & cost <= 0.10 (top 0.46%, 8 pts)",dragonfly,Dragonfly,100,36.46,34.0,99,14.52,2.5857017656947678e-09,***,98.82
+y90_c010,"yield >= 90 & cost <= 0.10 (top 0.46%, 8 pts)",gryffin,Gryffin,100,100.0,100.0,0,78.06,1.5777218104420236e-30,***,75.18
+y90_c010,"yield >= 90 & cost <= 0.10 (top 0.46%, 8 pts)",greedy,Greedy,100,54.26,49.0,82,32.32,1.946225430789694e-18,***,95.91
+y90_c010,"yield >= 90 & cost <= 0.10 (top 0.46%, 8 pts)",ofat,OFAT,100,40.08,36.0,96,18.14,3.912780448145996e-14,***,99.08
+y90_c010,"yield >= 90 & cost <= 0.10 (top 0.46%, 8 pts)",random,Random,100,82.66,100.0,34,60.72,2.2845411815200502e-27,***,90.17
+y90_c010,"yield >= 90 & cost <= 0.10 (top 0.46%, 8 pts)",synbo_oh,SynBO (one-hot),100,24.38,22.0,100,2.44,0.19308502413491407,ns,99.98
+y90_c010,"yield >= 90 & cost <= 0.10 (top 0.46%, 8 pts)",std_oh,SynBO-std (one-hot),100,25.24,22.0,100,3.3,0.1177915380423495,ns,99.89
+y80_c005,"yield >= 80 & cost <= 0.05 (top 0.46%, 8 pts)",synbo,SynBO,100,24.5,20.0,100,0.0,,,99.98
+y80_c005,"yield >= 80 & cost <= 0.05 (top 0.46%, 8 pts)",std,SynBO-std,100,31.26,32.0,100,6.76,6.519426158701194e-05,***,99.93
+y80_c005,"yield >= 80 & cost <= 0.05 (top 0.46%, 8 pts)",edbo,EDBO+,100,36.42,32.0,99,11.92,3.83744852832854e-06,***,99.0
+y80_c005,"yield >= 80 & cost <= 0.05 (top 0.46%, 8 pts)",bodi,BODi,100,44.68,32.0,89,20.18,2.219838226097931e-08,***,96.6
+y80_c005,"yield >= 80 & cost <= 0.05 (top 0.46%, 8 pts)",dragonfly,Dragonfly,100,47.16,45.0,96,22.66,6.036713530436173e-11,***,98.82
+y80_c005,"yield >= 80 & cost <= 0.05 (top 0.46%, 8 pts)",gryffin,Gryffin,100,87.22,100.0,14,62.72,1.4752462544989175e-23,***,75.18
+y80_c005,"yield >= 80 & cost <= 0.05 (top 0.46%, 8 pts)",greedy,Greedy,100,29.88,28.0,99,5.38,0.00926995212490698,**,95.91
+y80_c005,"yield >= 80 & cost <= 0.05 (top 0.46%, 8 pts)",ofat,OFAT,100,46.1,41.0,97,21.6,2.3638937107075174e-13,***,99.08
+y80_c005,"yield >= 80 & cost <= 0.05 (top 0.46%, 8 pts)",random,Random,100,77.6,100.0,38,53.1,7.895947611272312e-20,***,90.17
+y80_c005,"yield >= 80 & cost <= 0.05 (top 0.46%, 8 pts)",synbo_oh,SynBO (one-hot),100,17.74,16.0,100,-6.76,2.965035034988847e-08,***,99.98
+y80_c005,"yield >= 80 & cost <= 0.05 (top 0.46%, 8 pts)",std_oh,SynBO-std (one-hot),100,19.38,18.0,100,-5.12,0.0009856869355404844,***,99.89
+scalar_top005,norm_yield * norm_low_cost top 0.5% (9 pts),synbo,SynBO,100,19.4,16.0,100,0.0,,,99.98
+scalar_top005,norm_yield * norm_low_cost top 0.5% (9 pts),std,SynBO-std,100,31.98,31.0,100,12.58,2.0062600711892937e-14,***,99.93
+scalar_top005,norm_yield * norm_low_cost top 0.5% (9 pts),edbo,EDBO+,100,32.44,28.0,100,13.04,3.353066439654288e-07,***,99.0
+scalar_top005,norm_yield * norm_low_cost top 0.5% (9 pts),bodi,BODi,100,31.16,25.0,99,11.76,5.741497037447511e-08,***,96.6
+scalar_top005,norm_yield * norm_low_cost top 0.5% (9 pts),dragonfly,Dragonfly,100,29.5,26.0,100,10.1,1.2665516238832378e-05,***,98.82
+scalar_top005,norm_yield * norm_low_cost top 0.5% (9 pts),gryffin,Gryffin,100,100.0,100.0,0,80.6,1.5777218104420236e-30,***,75.18
+scalar_top005,norm_yield * norm_low_cost top 0.5% (9 pts),greedy,Greedy,100,32.7,30.0,99,13.3,8.471575603071142e-08,***,95.91
+scalar_top005,norm_yield * norm_low_cost top 0.5% (9 pts),ofat,OFAT,100,37.68,34.0,97,18.28,8.730189638858148e-17,***,99.08
+scalar_top005,norm_yield * norm_low_cost top 0.5% (9 pts),random,Random,100,77.44,100.0,37,58.04,1.0910419635749726e-25,***,90.17
+scalar_top005,norm_yield * norm_low_cost top 0.5% (9 pts),synbo_oh,SynBO (one-hot),100,18.42,16.0,100,-0.98,0.1904404414197777,ns,99.98
+scalar_top005,norm_yield * norm_low_cost top 0.5% (9 pts),std_oh,SynBO-std (one-hot),100,18.08,16.0,100,-1.32,0.13122666403132127,ns,99.89
+hv_95,HV >= 95% full Pareto HV,synbo,SynBO,100,24.08,22.0,100,0.0,,,99.98
+hv_95,HV >= 95% full Pareto HV,std,SynBO-std,100,37.3,38.0,100,13.22,1.5804497139589802e-12,***,99.93
+hv_95,HV >= 95% full Pareto HV,edbo,EDBO+,100,64.6,72.0,96,40.52,6.099706021996809e-24,***,99.0
+hv_95,HV >= 95% full Pareto HV,bodi,BODi,100,63.28,67.0,77,39.2,8.830680629176982e-22,***,96.6
+hv_95,HV >= 95% full Pareto HV,dragonfly,Dragonfly,100,46.14,46.0,99,22.06,1.2415757930819706e-17,***,98.82
+hv_95,HV >= 95% full Pareto HV,gryffin,Gryffin,100,100.0,100.0,0,75.92,1.5777218104420236e-30,***,75.18
+hv_95,HV >= 95% full Pareto HV,greedy,Greedy,100,73.58,78.0,65,49.5,2.1835669856517607e-27,***,95.91
+hv_95,HV >= 95% full Pareto HV,ofat,OFAT,100,48.98,46.0,96,24.9,4.977234830215872e-22,***,99.08
+hv_95,HV >= 95% full Pareto HV,random,Random,100,88.64,100.0,25,64.56,1.3095091026668796e-27,***,90.17
+hv_95,HV >= 95% full Pareto HV,synbo_oh,SynBO (one-hot),100,27.34,26.0,100,3.26,0.07239353692977989,ns,99.98
+hv_95,HV >= 95% full Pareto HV,std_oh,SynBO-std (one-hot),100,28.56,25.0,99,4.48,0.032072847083213556,*,99.89
+hv_98,HV >= 98% full Pareto HV,synbo,SynBO,100,28.54,26.0,100,0.0,,,99.98
+hv_98,HV >= 98% full Pareto HV,std,SynBO-std,100,43.98,46.0,100,15.44,1.266724034714342e-16,***,99.93
+hv_98,HV >= 98% full Pareto HV,edbo,EDBO+,100,70.8,74.0,92,42.26,3.2477403467949056e-26,***,99.0
+hv_98,HV >= 98% full Pareto HV,bodi,BODi,100,78.04,85.0,57,49.5,3.0141428555408596e-25,***,96.6
+hv_98,HV >= 98% full Pareto HV,dragonfly,Dragonfly,100,60.96,60.0,96,32.42,3.779357244920201e-22,***,98.82
+hv_98,HV >= 98% full Pareto HV,gryffin,Gryffin,100,100.0,100.0,0,71.46,1.5777218104420236e-30,***,75.18
+hv_98,HV >= 98% full Pareto HV,greedy,Greedy,100,83.18,95.0,56,54.64,1.798602863903907e-28,***,95.91
+hv_98,HV >= 98% full Pareto HV,ofat,OFAT,100,57.52,52.0,93,28.98,1.855655701639304e-20,***,99.08
+hv_98,HV >= 98% full Pareto HV,random,Random,100,98.46,100.0,4,69.92,1.5777218104420236e-30,***,90.17
+hv_98,HV >= 98% full Pareto HV,synbo_oh,SynBO (one-hot),100,30.68,28.0,100,2.14,0.2573954761441573,ns,99.98
+hv_98,HV >= 98% full Pareto HV,std_oh,SynBO-std (one-hot),100,33.96,30.0,99,5.42,0.013335775910644354,*,99.89
+hv_99,HV >= 99% full Pareto HV,synbo,SynBO,100,30.76,30.0,100,0.0,,,99.98
+hv_99,HV >= 99% full Pareto HV,std,SynBO-std,100,51.88,52.0,100,21.12,5.2737029440102706e-20,***,99.93
+hv_99,HV >= 99% full Pareto HV,edbo,EDBO+,100,81.34,86.0,77,50.58,1.7528489314010882e-27,***,99.0
+hv_99,HV >= 99% full Pareto HV,bodi,BODi,100,89.72,100.0,27,58.96,1.0476072821335037e-27,***,96.6
+hv_99,HV >= 99% full Pareto HV,dragonfly,Dragonfly,100,83.54,100.0,45,52.78,8.017982240666364e-27,***,98.82
+hv_99,HV >= 99% full Pareto HV,gryffin,Gryffin,100,100.0,100.0,0,69.24,1.5777218104420236e-30,***,75.18
+hv_99,HV >= 99% full Pareto HV,greedy,Greedy,100,87.8,100.0,46,57.04,1.1044052673094165e-28,***,95.91
+hv_99,HV >= 99% full Pareto HV,ofat,OFAT,100,62.06,56.0,90,31.3,1.4340768743790296e-19,***,99.08
+hv_99,HV >= 99% full Pareto HV,random,Random,100,100.0,100.0,0,69.24,1.5777218104420236e-30,***,90.17
+hv_99,HV >= 99% full Pareto HV,synbo_oh,SynBO (one-hot),100,33.48,30.0,100,2.72,0.14231823530453852,ns,99.98
+hv_99,HV >= 99% full Pareto HV,std_oh,SynBO-std (one-hot),100,38.24,32.0,98,7.48,0.002051273960170776,**,99.89

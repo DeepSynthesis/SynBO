@@ -1,0 +1,32 @@
+{
+  "paper_title": "High-throughput Synthesis and Screening of Iridium(III) Photocatalysts for the Fast and Chemoselective Dehalogenation of Aryl Bromides",
+  "paper_doi": "10.1021/acscatal.0c02247",
+  "publication": "ACS Catalysis 2020,10,6977–6987",
+  "author_data_doi": "10.1021/acscatal.0c02247.s002",
+  "author_data_url": "https://acs.figshare.com/articles/dataset/12469202",
+  "original_download": "https://ndownloader.figshare.com/files/23091674",
+  "supporting_information_url": "https://acs.figshare.com/articles/journal_contribution/12469199",
+  "manuscript_url": "https://par.nsf.gov/servlets/purl/10159101",
+  "manuscript_fixed_substrate_evidence": "Page15:1152 HTSS rate constants for photo-driven dehalogenation of bromopentafluorobenzene",
+  "reaction": "aryl bromide reductive dehalogenation",
+  "fixed_substrate": "bromopentafluorobenzene",
+  "factors": {
+    "CN": "48 cyclometalating ligand options",
+    "NN": "24 ancillary ligand options"
+  },
+  "coverage": "Full 48x24 Cartesian product;1152 unique pairs;0 missing;0 duplicate;all1152 rate constants finite",
+  "original_response": "Optically measured relative reaction rate constants; not endpoint reaction yield",
+  "original_workbook_columns": [
+    "CN",
+    "NN",
+    "Rate Constants"
+  ],
+  "response_units": "Not specified in the original XLS; no unit conversion or relabeling applied",
+  "limitations": [
+    "Only two variable factors, both catalyst ligands",
+    "No solvent/base/temperature condition grid in this1152-point table",
+    "Ligand structures/descriptors are not in the3-column XLS"
+  ],
+  "license": "CC BY-NC 4.0, as stated on the author Figshare dataset page",
+  "data_changes": "Only converted XLS tabular data to CSV; no response interpolation, filtering, normalization or imputation"
+}

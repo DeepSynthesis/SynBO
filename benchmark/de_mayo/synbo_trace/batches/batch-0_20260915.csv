@@ -1,0 +1,6 @@
+batch,index,type,CPA,Lewis_acid,Solvent,reactant2_eq,pred yield,pred ee,yield,ee
+0,1,EXPLORE,cpa_16,lewis_acid_15,IPA,1.5,-,-,0,0
+0,2,EXPLORE,cpa_16,lewis_acid_16,IPA,2.0,-,-,0,0
+0,3,EXPLORE,cpa_08,lewis_acid_14,PhCF3,2.0,-,-,0,0
+0,4,EXPLORE,cpa_05,lewis_acid_06,DMF,1.5,-,-,0,0
+0,5,EXPLORE,cpa_16,lewis_acid_20,HFIP,1.0,-,-,0,0

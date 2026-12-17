@@ -1,0 +1,37 @@
+response,scope,scale,method,n,factors,levels,source_column,order_1,order_2,remaining_variance,order_le_2,permuted_expected_le_2,main_df,pairwise_cumulative_df,grouped_cv_r2_main,grouped_cv_r2_le_2
+B–H,SynBO reference,yield,exact fANOVA,3960,aryl_halide | additive | base | ligand,15 × 22 × 3 × 4,yield,0.70337540,0.19823546,0.09838914,0.90161086,0.13008335,,,,
+Suzuki,SynBO reference,yield,exact fANOVA,4608,solvent | ligand | reactant1 | reactant2 | base,4 × 12 × 4 × 3 × 8,mp_yield,0.53489458,0.26988374,0.19522168,0.80477832,0.05817235,,,,
+CHA,SynBO reference,yield,exact fANOVA,1728,concentration | temperature | base | ligand | solvent,3 × 3 × 4 × 12 × 4,yield,0.60379458,0.23932853,0.15687689,0.84312311,0.09727852,,,,
+E1 13b,factorial core,yield,exact fANOVA,750,temperature | c#E1OH02 | c#HBr,5 × 5 × 30,yield,0.88518837,0.09484444,0.01996719,0.98003281,0.38050734,,,,
+E1 13b,factorial core,concentration,exact fANOVA,750,temperature | c#E1OH02 | c#HBr,5 × 5 × 30,pc#E1DB02,0.77547136,0.17938044,0.04514820,0.95485180,0.38050734,,,,
+E1 13b,complete temperatures,yield,exact fANOVA,620,temperature | c#E1OH02 | c#HBr,4 × 5 × 31,yield,0.88691795,0.09648238,0.01659967,0.98340033,0.41841680,,,,
+E1 13b,complete temperatures,concentration,exact fANOVA,620,temperature | c#E1OH02 | c#HBr,4 × 5 × 31,pc#E1DB02,0.79073286,0.17273897,0.03652816,0.96347184,0.41841680,,,,
+SN1 14b,factorial core,yield,exact fANOVA,620,temperature | vol#SN1OH03 | vol#HBr,4 × 5 × 31,yield,0.91863005,0.06297088,0.01839907,0.98160093,0.41841680,,,,
+SN1 14b,factorial core,concentration,exact fANOVA,620,temperature | vol#SN1OH03 | vol#HBr,4 × 5 × 31,pc#SN1Br03,0.88560898,0.09389648,0.02049453,0.97950547,0.41841680,,,,
+SN1 15b,factorial core,yield,exact fANOVA,744,Temperature | c#SN1OH01 | c#HBr,6 × 4 × 31,yield#SN1Br01,0.67464207,0.20282801,0.12252992,0.87747008,0.39434724,,,,
+SN1 15d,factorial core,yield,exact fANOVA,744,Temperature | c#SN1OH01 | c#HBr,6 × 4 × 31,yield#SN1Br01s1,0.23996055,0.41944870,0.34059075,0.65940925,0.39434724,,,,
+SN1 15b,factorial core,concentration,exact fANOVA,744,Temperature | c#SN1OH01 | c#HBr,6 × 4 × 31,15b_concentration,0.79155535,0.16006168,0.04838297,0.95161703,0.39434724,,,,
+SN1 15d,factorial core,concentration,exact fANOVA,744,Temperature | c#SN1OH01 | c#HBr,6 × 4 × 31,pc#SN1Br01s1,0.27308111,0.40537791,0.32154098,0.67845902,0.39434724,,,,
+Ugi 16e,factorial core,yield,exact fANOVA,1344,ic001 | ald001 | am001 | ptsa,4 × 4 × 4 × 21,yield,0.41554448,0.41169096,0.17276456,0.82723544,0.17572599,,,,
+Ugi 16e,factorial core,concentration,exact fANOVA,1344,ic001 | ald001 | am001 | ptsa,4 × 4 × 4 × 21,IIO029A,0.45218796,0.36552639,0.18228565,0.81771435,0.17572599,,,,
+Ugi 16e,all observed,yield,nested projection,3234,ic001 | ald001 | am001 | ptsa,7 × 7 × 7 × 21,yield,0.40071078,0.43979415,0.15949507,0.84050493,0.15651098,38.00000000,506.00000000,0.38112449,0.74612836
+Ugi 16e,all observed,concentration,nested projection,3234,ic001 | ald001 | am001 | ptsa,7 × 7 × 7 × 21,IIO029A,0.43044025,0.38372614,0.18583361,0.81416639,0.15651098,38.00000000,506.00000000,0.41604081,0.73405978
+Hantzsch 19d,26 °C factorial slice,yield,exact fANOVA,27,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M],3 × 3 × 3,19d_y_HPLC_[%],0.79359366,0.20111451,0.00529183,0.99470817,0.69230769,,,,
+Hantzsch 19e,26 °C factorial slice,yield,exact fANOVA,27,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M],3 × 3 × 3,19e_y_HPLC_[%],0.79235129,0.20264519,0.00500353,0.99499647,0.69230769,,,,
+Hantzsch 19k,26 °C factorial slice,yield,exact fANOVA,27,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M],3 × 3 × 3,19k_y_HPLC_[%],0.47955639,0.39691179,0.12353181,0.87646819,0.69230769,,,,
+Hantzsch 19j,26 °C factorial slice,yield,constant,27,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M],3 × 3 × 3,19j_y_HPLC_[%],,,,,,,,,
+Hantzsch 19d,80 °C factorial slice,yield,exact fANOVA,27,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M],3 × 3 × 3,19d_y_HPLC_[%],0.62613135,0.35590152,0.01796713,0.98203287,0.69230769,,,,
+Hantzsch 19e,80 °C factorial slice,yield,exact fANOVA,27,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M],3 × 3 × 3,19e_y_HPLC_[%],0.91313340,0.06914561,0.01772099,0.98227901,0.69230769,,,,
+Hantzsch 19k,80 °C factorial slice,yield,exact fANOVA,27,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M],3 × 3 × 3,19k_y_HPLC_[%],0.75803946,0.20189599,0.04006455,0.95993545,0.69230769,,,,
+Hantzsch 19j,80 °C factorial slice,yield,exact fANOVA,27,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M],3 × 3 × 3,19j_y_HPLC_[%],0.32713905,0.61732698,0.05553397,0.94446603,0.69230769,,,,
+Hantzsch 19d,factorial core,yield,exact fANOVA,54,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M] | temperature,3 × 3 × 3 × 2,19d_y_HPLC_[%],0.54326448,0.34464108,0.11209444,0.88790556,0.47169811,,,,
+Hantzsch 19e,factorial core,yield,exact fANOVA,54,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M] | temperature,3 × 3 × 3 × 2,19e_y_HPLC_[%],0.60681868,0.36883887,0.02434245,0.97565755,0.47169811,,,,
+Hantzsch 19k,factorial core,yield,exact fANOVA,54,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M] | temperature,3 × 3 × 3 × 2,19k_y_HPLC_[%],0.50328377,0.37482874,0.12188749,0.87811251,0.47169811,,,,
+Hantzsch 19j,factorial core,yield,exact fANOVA,54,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M] | temperature,3 × 3 × 3 × 2,19j_y_HPLC_[%],0.55322514,0.25224074,0.19453412,0.80546588,0.47169811,,,,
+Hantzsch 19d,factorial core,concentration,exact fANOVA,54,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M] | temperature,3 × 3 × 3 × 2,19d_c_HPLC_[M],0.50176169,0.36345860,0.13477971,0.86522029,0.47169811,,,,
+Hantzsch 19e,factorial core,concentration,exact fANOVA,54,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M] | temperature,3 × 3 × 3 × 2,19e_c_HPLC_[M],0.74797069,0.21702713,0.03500218,0.96499782,0.47169811,,,,
+Hantzsch 19k,factorial core,concentration,exact fANOVA,54,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M] | temperature,3 × 3 × 3 × 2,19k_c_HPLC_[M],0.45294180,0.40061750,0.14644071,0.85355929,0.47169811,,,,
+Hantzsch 19j,factorial core,concentration,exact fANOVA,54,c#methoxybenzaldehyde_[M] | c#ethyl_acetoacetate_[M] | c#ammonium_acetate_[M] | temperature,3 × 3 × 3 × 2,19j_c_HPLC_[M],0.60551354,0.31059746,0.08388900,0.91611100,0.47169811,,,,
+PBA styrene oxide,all observed,yield,nested projection,756,Mn | Fe | Co | Ni | Cu | M1-Fe,6 × 6 × 6 × 6 × 6 × 6,Yield_of_styrene_oxide (%),0.74714163,0.18503490,0.06782347,0.93217653,0.30331126,29.00000000,229.00000000,0.69678935,0.84337722
+PBA benzaldehyde,all observed,yield,nested projection,756,Mn | Fe | Co | Ni | Cu | M1-Fe,6 × 6 × 6 × 6 × 6 × 6,Yield_of_benzaldehyde (%),0.60765787,0.20469232,0.18764981,0.81235019,0.30331126,29.00000000,229.00000000,0.56482856,0.53045326
+PBA styrene oxide,all observed,selectivity,nested projection,756,Mn | Fe | Co | Ni | Cu | M1-Fe,6 × 6 × 6 × 6 × 6 × 6,Selectivity_of_styrene_oxide (%),0.61596387,0.22510566,0.15893047,0.84106953,0.30331126,29.00000000,229.00000000,0.56542439,0.57441295

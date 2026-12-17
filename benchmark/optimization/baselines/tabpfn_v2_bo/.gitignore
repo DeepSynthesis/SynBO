@@ -1,0 +1,5 @@
+/results/**
+!/results/**/
+!/results/**/round_*.csv
+!/results/**/all_batches_final_round_*.csv
+!/results/reference/runs.csv

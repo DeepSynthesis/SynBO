@@ -1,0 +1,40 @@
+{
+  "dataset": "C-N_coupling_HTE-origin.csv (100% real, zero imputation)",
+  "n_rows": 29572,
+  "factors": [
+    "electro",
+    "catalyst",
+    "ligand",
+    "base",
+    "solvent",
+    "temperature"
+  ],
+  "levels": {
+    "electro": 2,
+    "catalyst": 29,
+    "ligand": 151,
+    "base": 11,
+    "solvent": 4,
+    "temperature": 3
+  },
+  "block_dims": [
+    1,
+    25,
+    26,
+    9,
+    9,
+    1
+  ],
+  "n_seeds": 50,
+  "checkpoints": [
+    20,
+    40,
+    60,
+    80,
+    100
+  ],
+  "budget": 100,
+  "batch_size": 2,
+  "top_05_threshold_pct": 30.341896808000016,
+  "elapsed_sec": 280.1134358448908
+}

@@ -1,0 +1,24 @@
+{
+  "true_2x2": {
+    "CgMe-PPh|BuCN": 60.124166666666675,
+    "CgMe-PPh|DMAc": 76.91361111111111,
+    "BrettPhos|BuCN": 40.46222222222222,
+    "BrettPhos|DMAc": 2.3402777777777777,
+    "delta_CgMe_DMAc_minus_BuCN": 16.789444444444435,
+    "delta_BrettPhos_DMAc_minus_BuCN": -38.121944444444445
+  },
+  "pred_2x2_mean": {
+    "CgMe-PPh|BuCN": 47.51437862317991,
+    "CgMe-PPh|DMAc": 70.65064629734587,
+    "BrettPhos|BuCN": 4.160153731153396,
+    "BrettPhos|DMAc": 6.384451024574595,
+    "delta_CgMe_DMAc_minus_BuCN": 23.136267674165993,
+    "delta_BrettPhos_DMAc_minus_BuCN": 2.2242972934212015,
+    "interaction_contrast_mean": 20.911970380744787
+  },
+  "sign_reversal_rate": 0.1,
+  "contrast_positive_rate": 0.96,
+  "surface_pearson_r_mean": 0.7582989834750812,
+  "g_ls_pearson_r_mean": 0.5944456246891012,
+  "g_ls_mean_surface_r": 0.758449859205684
+}

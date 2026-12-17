@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "SynBO: Bayesian Optimization in Combinatorial Chemical Spaces"
 message: "If you use SynBO in your research, please cite this software using the metadata below."
 type: software
-version: "1.0.1"
+version: "1.0.2"
 license: MIT
 repository-code: "https://github.com/Deepsynthesis/SynBO"
 url: "https://synbo.deepsynthesis.top"

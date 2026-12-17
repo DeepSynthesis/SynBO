@@ -1,6 +1,14 @@
 Changelog
 =========
 
+1.0.2
+-----
+
+* Trimmed unused runtime dependencies from ``pyproject.toml``.
+* Fixed RDKit ``ExplicitBitVect`` conversion to NumPy arrays in
+  ``synbo.descriptor.spoc_desc`` for NumPy 2.x compatibility.
+* Enabled the full ``pytest`` unit test suite in CI.
+
 1.0.1
 -----
 

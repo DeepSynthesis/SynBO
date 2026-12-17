@@ -19,9 +19,9 @@ author = 'Zhenzhi Tan'
 try:
     with open(os.path.abspath('../pyproject.toml'), encoding='utf-8') as f:
         match = re.search(r'^version\s*=\s*"([^"]+)"', f.read(), re.MULTILINE)
-        release = match.group(1) if match else '1.0.1'
+        release = match.group(1) if match else '1.0.2'
 except Exception:
-    release = '1.0.1'
+    release = '1.0.2'
 
 version = release
 
